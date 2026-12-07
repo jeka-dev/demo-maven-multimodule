@@ -23,7 +23,10 @@ Install as a native application:
 jeka app: install repo=https://github.com/jeka-dev/demo-maven-multimodule runtime=NATIVE
 ```
 
-Run the application:
+The repository has no tag, so JeKa installs the last commit of the `main` branch. It asks for the name of the command:
+press Enter to keep `demo-maven-multimodule`.
+
+Run the application, which prints `Hello Hello`:
 ```shell
 demo-maven-multimodule
 ```
